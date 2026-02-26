@@ -1,0 +1,56 @@
+<html>
+<h1><b>Vedanth</b></h1>
+<h2><b>CS25188</b></h2>
+<h3 align="left">Personal time table</h3>
+
+<table border="3px" cellspacing="5" cellpadding="10">
+
+<tr>
+<th>Day/time</th>
+<th>7:30pm</th>
+<th>8:30pm</th>
+<th>9:30pm</th>
+<th>10:30pm</th>
+<th>11:00pm</th>
+</tr>
+
+<tr>
+<th>Mon</th>
+<td>Math</td>
+<td>Codetantra</td>
+<td rowspan="5">Dinner</td>
+<td>Chemistry</td>
+<td rowspan="4"><u>Call time</u></td>
+</tr>
+
+<tr>
+<th>Tue</th>
+<td>Chemistry</td>
+<td>Maths</td>
+<td>EE</td>
+</tr>
+
+<tr>
+<th>Wed</th>
+<td>Codetantra</td>
+<td>Maths</td>
+<td>Chemistry</td>
+</tr>
+
+<tr>
+<th>Thu</th>
+<td>EE</td>
+<td>Codetantra</td>
+<td>Maths</td>
+</tr>
+
+<tr>
+<th>Fri</th>
+<td>Maths</td>
+<td>Codetantra</td>
+<td>EE</td>
+<td>Chemistry</td>
+</tr>
+
+</table>
+</html>
