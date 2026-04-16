@@ -2,9 +2,7 @@
 <h1><b>Vedanth</b></h1>
 <h2><b>CS25188</b></h2>
 <h3 align="left">Personal time table</h3>
-
 <table border="3px" cellspacing="5" cellpadding="10">
-
 <tr>
 <th>Day/time</th>
 <th>7:30pm</th>
@@ -51,6 +49,5 @@
 <td>EE</td>
 <td>Chemistry</td>
 </tr>
-
 </table>
 </html>
